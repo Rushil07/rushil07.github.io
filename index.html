@@ -1,217 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Rushil Malik | Level Designer</title>
-
-  <!-- Google Font -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Rushil Malik — level designer creating gameplay spaces with clear flow, purposeful encounters, and memorable atmosphere.">
+  <title>Rushil Malik — Level Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<!-- ================= NAV ================= -->
-<nav class="nav">
-  <div class="container nav-inner">
-
-    <div class="nav-left"></div>
-
-<div class="nav-center">
-  <a href="#" class="nav-link active" data-tab="home">
-  <svg class="nav-icon" viewBox="0 0 24 24">
-    <path d="M3 10.5L12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>
-  </svg>
-  <span>Home</span>
-</a>
-
-<a href="#" class="nav-link" data-tab="projects">
-  <svg class="nav-icon" viewBox="0 0 24 24">
-    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-  </svg>
-  <span>Projects</span>
-</a>
-
-<a href="#" class="nav-link" data-tab="about">
-  <svg class="nav-icon" viewBox="0 0 24 24">
-    <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/>
-  </svg>
-  <span>About Me</span>
-</a>
-</div>
-
-    <div class="nav-right">
-      <a href="CV_Rushil_Malik.pdf" target="_blank" class="resume-btn">
-        <!-- optional icon -->
-        <svg class="resume-icon" viewBox="0 0 24 24">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-          <path d="M14 2v6h6"/>
-        </svg>
-        My Resume
-      </a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="wordmark" href="#top" aria-label="Rushil Malik, home"><span>RM</span><span class="wordmark-name">Rushil Malik<small>Level Designer</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><i></i><i></i></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#featured">Featured</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="resume-link" href="CV_Rushil_Malik.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+      </nav>
     </div>
+  </header>
 
-  </div>
-</nav>
-
-<!-- ================= MAIN CONTENT ================= -->
-<main class="tab-container">
-
-  <!-- ========== HOME TAB ========== -->
-  <section class="tab-panel active" data-tab="home">
-    <section class="hero">
-      <div class="container">
-        <h1 class="hero-name hero-animate">Rushil Malik</h1>
-        <h2 class="hero-role hero-animate">Level Designer</h2>
-
-        <p class="hero-desc hero-animate">
-          Designing gameplay-focused levels with strong player flow,
-          visual guidance, and system-driven design.
-        </p>
-
-        <div class="hero-actions hero-animate">
-          <a href="#" class="primary-btn" data-tab-trigger="projects">
-            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-            </svg>
-            View Projects
-          </a>
-
-          <a href="#" class="secondary-btn" data-tab-trigger="about">
-            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/>
-            </svg>
-            About Me
-          </a>
+  <main id="main">
+    <section id="top" class="hero section-shell">
+      <div class="hero-copy">
+        <h1>Rushil<br><em>Malik</em><span class="hero-period">.</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-role">Level Designer <b>·</b> Gameplay &amp; Worldbuilding</p>
+          <p class="hero-intro">I shape spaces that guide the player, build tension, and make every encounter feel intentional.</p>
+          <a class="text-link" href="#featured">Explore my work <span aria-hidden="true">↓</span></a>
         </div>
       </div>
     </section>
 
-    <div class="scroll-indicator">
-      <span>SCROLL</span>
+    <section class="intro-strip" aria-label="Design approach">
+      <div class="strip-inner"><span class="strip-label">My focus</span><p>Player flow <i>✳</i> Spatial storytelling <i>✳</i> Gameplay systems</p></div>
+    </section>
 
-      <svg class="scroll-arrow" viewBox="0 0 24 24">
-        <path d="M12 16.5l-6-6h12z"/>
-      </svg>
-    </div>
-    
-    <section class="home-section">
-      <div class="container">
-        <h2 class="section-title">What I Do</h2>
+    <section id="featured" class="featured-section section-shell" aria-labelledby="featured-heading">
+      <div class="section-heading"><h2 id="featured-heading" class="section-label">Featured Project</h2></div>
+      <div class="featured-card">
+        <div class="featured-visual video-with-play"><video class="featured-trailer" controls playsinline preload="metadata" aria-label="Ninja Blitz trailer"><source src="assets/ninja-blitz/ninja-blitz-trailer.mp4" type="video/mp4">Your browser does not support video playback.</video><button class="video-center-play" type="button" aria-label="Play Ninja Blitz trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button></div>
+        <div class="featured-info"><div class="featured-title-row"><img class="featured-logo" src="assets/ninja-blitz-cover.png" alt="Ninja Blitz game artwork"><h3>Ninja Blitz</h3></div><div class="featured-meta"><span>Puzzle / Strategy</span><span>Mobile</span><span>Unity</span></div><p class="featured-description">A mobile puzzle-strategy game built in Unity.</p><div class="featured-role"><h4>My work</h4><p>Level design, game balancing, player progression, UI/UX design, playtesting, and bug reporting.</p></div><a class="store-button" href="https://play.google.com/store/apps/details?id=com.nampstudios.ninjablitz&amp;hl=en_IN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.7v18.6L20 12 4 2.7z"/></svg>Play on Google Play</a></div>
+      </div>
+      <div class="featured-gallery" aria-label="Ninja Blitz screenshots and gameplay videos">
+        <button class="media-tile screenshot-tile image-open" type="button" data-image="assets/ninja-blitz/images/environment-1.jpg" data-alt="Ninja Blitz forest level with a portal and enemy characters" data-title="Verdant Gate" aria-label="Open Verdant Gate image"><img src="assets/ninja-blitz/images/environment-1.jpg" alt="" loading="lazy"><span class="image-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.3 4.3M10.8 7.8v6M7.8 10.8h6"></path></svg></span></button>
+        <button class="media-tile screenshot-tile image-open" type="button" data-image="assets/ninja-blitz/images/environment-2.jpg" data-alt="Ninja Blitz lava level environment" data-title="Ember Gate" aria-label="Open Ember Gate image"><img src="assets/ninja-blitz/images/environment-2.jpg" alt="" loading="lazy"><span class="image-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.3 4.3M10.8 7.8v6M7.8 10.8h6"></path></svg></span></button>
+        <button class="media-tile screenshot-tile image-open" type="button" data-image="assets/ninja-blitz/images/environment-3.jpg" data-alt="Ninja Blitz dark ice level environment" data-title="Midnight Gate" aria-label="Open Midnight Gate image"><img src="assets/ninja-blitz/images/environment-3.jpg" alt="" loading="lazy"><span class="image-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.3 4.3M10.8 7.8v6M7.8 10.8h6"></path></svg></span></button>
+        <button class="media-tile screenshot-tile image-open" type="button" data-image="assets/ninja-blitz/images/environment-4.jpg" data-alt="Ninja Blitz snowy level gameplay" data-title="Frost Gate" aria-label="Open Frost Gate image"><img src="assets/ninja-blitz/images/environment-4.jpg" alt="" loading="lazy"><span class="image-zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m16 16 4.3 4.3M10.8 7.8v6M7.8 10.8h6"></path></svg></span></button>
+        <div class="media-tile video-tile video-with-play"><video controls playsinline preload="metadata" aria-label="Ninja Blitz play clip 1"><source src="assets/ninja-blitz/videos/creative-video-1.mp4" type="video/mp4"></video><button class="video-center-play" type="button" aria-label="Play video 1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button></div>
+        <div class="media-tile video-tile video-with-play"><video controls playsinline preload="metadata" aria-label="Ninja Blitz play clip 2"><source src="assets/ninja-blitz/videos/creative-video-2.mp4" type="video/mp4"></video><button class="video-center-play" type="button" aria-label="Play video 2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button></div>
+        <div class="media-tile video-tile video-with-play"><video controls playsinline preload="metadata" aria-label="Ninja Blitz play clip 3"><source src="assets/ninja-blitz/videos/creative-video-3.mp4" type="video/mp4"></video><button class="video-center-play" type="button" aria-label="Play video 3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button></div>
+        <div class="media-tile video-tile video-with-play"><video controls playsinline preload="metadata" aria-label="Ninja Blitz play clip 4"><source src="assets/ninja-blitz/videos/creative-video-4.mp4" type="video/mp4"></video><button class="video-center-play" type="button" aria-label="Play video 4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button></div>
+      </div>
+    </section>
 
-        <div class="home-grid">
-          <div class="home-card">
-            <h3>Level Design</h3>
-            <p>Player flow, pacing, encounter design, and spatial storytelling.</p>
-          </div>
+    <dialog class="image-project-dialog" id="image-lightbox" aria-labelledby="lightbox-title">
+      <div class="image-project-shell">
+        <section class="image-project-gallery" aria-label="Ninja Blitz media">
+          <div class="image-project-main"><img id="lightbox-image" src="" alt=""><video id="lightbox-video" controls playsinline preload="metadata" hidden></video><button class="image-video-play" id="image-video-play" type="button" aria-label="Play selected video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.8v14.4L19 12 7 4.8z"></path></svg></button><button class="image-project-prev" type="button" aria-label="Previous media">‹</button><button class="image-project-next" type="button" aria-label="Next media">›</button></div>
+          <div class="image-project-thumbnails" id="lightbox-thumbnails" aria-label="Choose media"></div>
+        </section>
+        <aside class="image-project-info">
+          <button class="image-lightbox-close" type="button" aria-label="Close image viewer">×</button>
+          <p class="image-project-kicker">FEATURED PROJECT</p>
+          <h2 id="lightbox-title">Ninja Blitz</h2>
+          <h3 id="lightbox-caption"></h3>
+          <p>A look at the colorful arenas and level spaces created for Ninja Blitz.</p>
+          <div class="image-project-tags"><span>Mobile</span><span>Unity</span><span>Level Design</span></div>
+          <a class="store-button" href="https://play.google.com/store/apps/details?id=com.nampstudios.ninjablitz&amp;hl=en_IN" target="_blank" rel="noopener noreferrer">Play on Google Play</a>
+        </aside>
+      </div>
+    </dialog>
 
-          <div class="home-card">
-            <h3>Game Genres</h3>
-            <p>FPS, Horror, Hypercasual, and experimental AI-driven gameplay.</p>
-          </div>
+    <section id="games" class="games-section section-shell" aria-labelledby="games-heading">
+      <div class="section-heading"><h2 id="games-heading" class="section-label">Portfolio / Games</h2></div>
+      <div class="games-grid">
+        <button class="game-card" type="button" aria-haspopup="dialog" data-title="Floors of Fear" data-kind="Horror · Unity" data-description="Designed horror gameplay spaces focused on tension, pacing, and navigation flow. Built atmosphere through lighting and environmental storytelling." data-role="Level Design, Lighting, UI, and VFX" data-tools="Unity">
+          <span class="game-card-art game-art-floors"><span class="game-card-label">HORROR / LEVEL DESIGN</span><strong>FLOORS<br>OF FEAR</strong></span><span class="game-card-info"><strong>Floors of Fear</strong><small>Horror · Unity</small></span>
+        </button>
+        <button class="game-card" type="button" aria-haspopup="dialog" data-title="Paheli" data-kind="Action RPG · PC" data-description="Designed a narrative-driven gameplay experience combining action and exploration, with player progression, combat interactions, and structured level flow." data-role="Gameplay Design, Progression, and Level Flow" data-tools="Unity · PC">
+          <span class="game-card-art game-art-paheli"><span class="game-card-label">ACTION RPG / PC</span><strong>PAHELI</strong></span><span class="game-card-info"><strong>Paheli</strong><small>Action RPG · PC</small></span>
+        </button>
+      </div>
+      <p class="games-note">Project screenshots and video can be added to each project popup as you share the media.</p>
+    </section>
 
-          <div class="home-card">
-            <h3>Tools</h3>
-            <p>Unity, Unreal Engine, Blender, rapid prototyping workflows.</p>
+    <dialog class="game-dialog" id="game-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-shell"><button class="dialog-close" type="button" aria-label="Close project details">×</button><div class="dialog-media" id="dialog-media"><div class="dialog-media-placeholder"><span class="dialog-media-kicker">PROJECT GALLERY</span><strong id="dialog-media-title"></strong><small>Screenshots and video will be shown here once project media is added.</small></div></div><div class="dialog-content"><p class="eyebrow" id="dialog-kind"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><dl class="dialog-details"><div><dt>My contribution</dt><dd id="dialog-role"></dd></div><div><dt>Tools</dt><dd id="dialog-tools"></dd></div></dl></div></div>
+    </dialog>
+
+    <section id="about" class="about-section section-shell">
+      <h2 class="section-label">About Me</h2>
+      <div class="about-layout">
+        <div class="about-aside"><div class="about-photo-slot" aria-hidden="true"></div></div>
+        <div class="about-content">
+          <h2>Hey, I’m Rushil!</h2>
+          <p class="about-lead">I’ve been an avid gamer for most of my life, and I’ve always been curious about what happens behind the screen: the thinking, making, and testing that bring a game together.</p>
+          <p class="about-copy">For the past five years, I’ve worked at an indie studio across game design, level design, lighting, UI/UX, and QA. I’ve contributed to a range of games and prototypes, including building 50+ gameplay stages. One released title I worked on is currently available on Google Play. I’m now looking to join a new team, keep learning from great people, and help ship memorable games.</p>
+          <div class="skill-groups">
+            <section class="skill-group" aria-labelledby="skills-heading">
+              <h3 id="skills-heading">Skills</h3>
+              <div class="skill-list"><span>Level Design</span><span>Game Design</span><span>Blockout</span><span>Gameplay Flow</span><span>Balancing</span><span>UI/UX</span><span>Playtesting</span><span>Optimization</span><span>World Building</span></div>
+            </section>
+            <section class="skill-group" aria-labelledby="software-heading">
+              <h3 id="software-heading">Software</h3>
+              <div class="skill-list"><span>Unity</span><span>Unreal Engine</span><span>Blender</span><span>Premiere Pro</span><span>Photoshop</span><span>Git</span><span>Taiga</span></div>
+            </section>
           </div>
         </div>
       </div>
     </section>
-  </section>
 
-  <!-- ========== PROJECTS TAB ========== -->
-  <section class="tab-panel" data-tab="projects">
-    <section class="home-section">
-      <div class="container">
-        <h2 class="section-title">Projects</h2>
-
-        <div class="home-grid">
-          <div class="home-card">
-            <h3>Horror Facility Level</h3>
-            <p>Atmospheric level focused on tension, lighting, and pacing.</p>
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="section-shell">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="eyebrow section-label">Contact</p>
+            <h2 id="contact-heading">Let’s make<br><em>something memorable.</em></h2>
+            <p class="contact-note">I’m open to Game Design, Level Design, QA Testing, and Lighting roles. If you’re building a team or a game, I’d love to connect.</p>
           </div>
-
-          <div class="home-card">
-            <h3>Runner Prototype</h3>
-            <p>Fast-iteration hypercasual level with difficulty scaling.</p>
-          </div>
-
-          <div class="home-card">
-            <h3>AI Enemy Sandbox</h3>
-            <p>System-driven encounters and AI behavior testing spaces.</p>
+          <div class="contact-links" aria-label="Find me online">
+            <a class="contact-card" href="https://www.linkedin.com/in/rushil-malik-2328a7131/" target="_blank" rel="noopener noreferrer"><span class="social-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56zM22.22 0H1.78C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.78 24h20.44c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span class="social-copy"><strong>LinkedIn</strong><small>Connect professionally</small></span></a>
+            <a class="contact-card" href="https://rushil4.artstation.com/" target="_blank" rel="noopener noreferrer"><span class="social-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M0 17.723l2.027 3.505h.001a2.424 2.424 0 0 0 2.164 1.333h13.457l-2.792-4.838H0zm24 .025c0-.484-.143-.935-.388-1.314L15.728 2.728a2.424 2.424 0 0 0-2.142-1.289H9.419L21.598 22.54l1.92-3.325c.378-.637.482-.919.482-1.467zm-11.129-3.462L7.428 4.858l-5.444 9.428h10.887z"/></svg></span><span class="social-copy"><strong>ArtStation</strong><small>View my portfolio</small></span></a>
+            <a class="contact-card" href="https://www.instagram.com/rushil.09" target="_blank" rel="noopener noreferrer"><span class="social-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="icon-stroke" x="3" y="3" width="18" height="18" rx="5"/><circle class="icon-stroke" cx="12" cy="12" r="4.2"/><circle cx="17.7" cy="6.5" r="1.15"/></svg></span><span class="social-copy"><strong>Instagram</strong><small>Work and behind the scenes</small></span></a>
+            <div class="contact-card discord-card"><span class="social-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19.6 5.2a18 18 0 0 0-4.5-1.4l-.6 1.2a16.7 16.7 0 0 0-5 0l-.6-1.2a18 18 0 0 0-4.5 1.4C1.6 9.1.8 12.9 1.2 16.6a18 18 0 0 0 5.5 2.8l1.2-1.9-1.9-.9.5-.4a13 13 0 0 0 11 0l.5.4-1.9.9 1.2 1.9a18 18 0 0 0 5.5-2.8c.5-4.3-.8-8.1-3.2-11.4zM8.8 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg></span><span class="social-copy"><strong>Discord</strong><small>rushil_09</small></span></div>
+            <a class="contact-card email-card" href="mailto:malikrushil@gmail.com"><span class="social-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 8.1L3.2 7.2v9.7h17.6V7.2zM4.4 7l7.6 5.2L19.6 7z"/></svg></span><span class="social-copy"><strong>Email</strong><small>malikrushil@gmail.com</small></span></a>
           </div>
         </div>
       </div>
     </section>
-  </section>
+  </main>
 
-  <!-- ========== ABOUT TAB ========== -->
-  <section class="tab-panel" data-tab="about">
-    <section class="home-section">
-      <div class="container">
-        <h2 class="section-title">About Me</h2>
-
-        <p style="max-width: 700px; color: var(--text-muted);">
-          I’m a creative and detail-oriented Level Designer with a passion for
-          crafting immersive worlds and engaging gameplay. I focus on player
-          flow, pacing, and environmental storytelling, with experience across
-          Unity, Unreal Engine, and rapid prototyping pipelines.
-        </p>
-
-        <div class="tags" style="margin-top: 24px;">
-          <span>Unity</span>
-          <span>Unreal</span>
-          <span>FPS</span>
-          <span>Horror</span>
-          <span>AI Games</span>
-        </div>
-
-        <div style="margin-top: 40px;">
-          <p>Email: <a href="mailto:malikrushil@gmail.com">malikrushil@gmail.com</a></p>
-        </div>
-      </div>
-    </section>
-  </section>
-
-</main>
-
-<!-- ================= TAB SWITCH SCRIPT ================= -->
-<script>
-  const navLinks = document.querySelectorAll(".nav-link");
-  const panels = document.querySelectorAll(".tab-panel");
-  const tabTriggers = document.querySelectorAll("[data-tab-trigger]");
-
-  function switchTab(target) {
-    // nav
-    navLinks.forEach(link => {
-      link.classList.toggle("active", link.dataset.tab === target);
-    });
-
-    // panels
-    panels.forEach(panel => {
-      panel.classList.toggle("active", panel.dataset.tab === target);
-    });
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  navLinks.forEach(link => {
-    link.addEventListener("click", e => {
-      e.preventDefault();
-      switchTab(link.dataset.tab);
-    });
-  });
-
-  tabTriggers.forEach(btn => {
-    btn.addEventListener("click", e => {
-      e.preventDefault();
-      switchTab(btn.dataset.tabTrigger);
-    });
-  });
-</script>
-
+  <footer class="site-footer"><div class="section-shell footer-inner"><a class="footer-name" href="#top">Rushil Malik<span>Level Designer</span></a><p>© <span id="year">2026</span> Rushil Malik</p><a href="#top" class="back-top">Back to top</a></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
