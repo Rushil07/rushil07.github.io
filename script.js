@@ -48,21 +48,28 @@ if (year) year.textContent = new Date().getFullYear();
 const gameDialog = document.querySelector("#game-dialog");
 if (gameDialog) {
   const dialogTitle = gameDialog.querySelector("#dialog-title");
-  const dialogMediaTitle = gameDialog.querySelector("#dialog-media-title");
+  const dialogCover = gameDialog.querySelector("#dialog-cover");
   const dialogKind = gameDialog.querySelector("#dialog-kind");
   const dialogDescription = gameDialog.querySelector("#dialog-description");
   const dialogRole = gameDialog.querySelector("#dialog-role");
+  const dialogRoleRow = dialogRole.closest("div");
   const dialogTools = gameDialog.querySelector("#dialog-tools");
+  const dialogToolsRow = dialogTools.closest("div");
+  const dialogProjectLink = gameDialog.querySelector("#dialog-project-link");
 
   document.querySelectorAll(".game-card").forEach((card) => {
     card.addEventListener("click", () => {
       const title = card.dataset.title || "Project";
       dialogTitle.textContent = title;
-      dialogMediaTitle.textContent = title;
+      dialogCover.src = card.dataset.image || "";
+      dialogCover.alt = `${title} project artwork`;
       dialogKind.textContent = card.dataset.kind || "Project";
       dialogDescription.textContent = card.dataset.description || "";
       dialogRole.textContent = card.dataset.role || "";
+      dialogRoleRow.hidden = !card.dataset.role;
       dialogTools.textContent = card.dataset.tools || "";
+      dialogToolsRow.hidden = !card.dataset.tools;
+      dialogProjectLink.href = card.dataset.projectUrl || "#";
       gameDialog.showModal();
     });
   });
